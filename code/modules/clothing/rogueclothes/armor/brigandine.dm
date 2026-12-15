@@ -283,6 +283,9 @@
 	desc = "A brigandine cuirass covered with an additional layer of plate armor. </br><i>'Henry's \
 	come to see us!'</i>"
 	icon_state = "heavybrig"
+	armor_class = ARMOR_CLASS_HEAVY
+	max_integrity = ARMOR_INT_CHEST_PLATE_BRIGANDINE + ARMOR_INT_CHEST_PLATE_BRIGANDINE_WEIGHT_MODIFIER //meant to be a sidegrade to Coat of Plates.
+	
 
 /obj/item/clothing/suit/roguetown/armor/brigandine/heavy/henry/retinue/Initialize(mapload)
 	. = ..()
